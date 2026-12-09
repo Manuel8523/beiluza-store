@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09090d">
+<meta name="description" content="Beiluza Store: solicita tu recarga de Free Fire con atención personalizada por WhatsApp.">
+<title>Beiluza Store — Recargas Free Fire</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--bg:#09090d;--surface:#111119;--surface2:#171722;--line:#292936;--red:#f02d52;--red2:#a90f32;--white:#f7f7fb;--muted:#a5a5b4;--green:#21c875}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.container{width:min(1160px,92%);margin:auto}
+.topbar{background:#e92a4d;color:white;text-align:center;padding:9px 12px;font-size:12px;font-weight:700;letter-spacing:.3px}
+header{position:sticky;top:0;z-index:20;background:#09090deF;border-bottom:1px solid #ffffff12;backdrop-filter:blur(14px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.logo{font:900 30px 'Barlow Condensed',sans-serif;letter-spacing:1.2px}.logo b{color:var(--red)}.navlinks{display:flex;gap:27px;color:#c4c4ce;font-size:13px;font-weight:600}.navlinks a:hover{color:white}.navright{display:flex;align-items:center;gap:12px}.status{font-size:11px;color:#b9f5d6;display:flex;align-items:center;gap:7px}.dot{width:7px;height:7px;border-radius:50%;background:#22d37a;box-shadow:0 0 12px #22d37a}
+.btn{border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:8px;padding:14px 19px;background:linear-gradient(110deg,#fa365b,#c9183e);color:white;font-size:13px;font-weight:800;box-shadow:0 9px 25px #ed28502b;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn-outline{background:transparent;border:1px solid #454552;box-shadow:none}.btn-green{background:var(--green);color:#07140c;box-shadow:none}
+.hero{padding:74px 0 62px;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;min-height:540px}.kicker{font-size:11px;letter-spacing:2.6px;text-transform:uppercase;color:#ff8399;font-weight:800;display:flex;align-items:center;gap:10px}.kicker:before{content:"";width:27px;height:2px;background:var(--red)}h1{font:900 clamp(55px,7vw,91px)/.88 'Barlow Condensed',sans-serif;letter-spacing:-1px;margin:22px 0 18px;text-transform:uppercase}h1 span{color:var(--red)}.hero-copy{max-width:510px;color:#b5b5c1;line-height:1.75;font-size:15px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.micro{display:flex;gap:18px;flex-wrap:wrap;margin-top:27px;color:#9e9eac;font-size:11px}.micro span{display:flex;align-items:center;gap:7px}.hero-visual{height:390px;position:relative;border:1px solid #ffffff18;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#68182b 0,#29101c 30%,#11111a 68%,#0d0d13 100%);box-shadow:0 28px 90px #0008}.hero-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,#ffffff0b 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(to bottom,black,transparent)}.hero-visual:after{content:"";position:absolute;width:310px;height:310px;border:1px solid #ff526b55;border-radius:50%;left:50%;top:45%;transform:translate(-50%,-50%);box-shadow:0 0 0 35px #ff526b0a,0 0 0 70px #ff526b08}.crystal{position:absolute;z-index:2;left:50%;top:44%;transform:translate(-50%,-50%);font-size:145px;filter:drop-shadow(0 15px 25px #ff174d80)}.visual-label{position:absolute;z-index:3;bottom:22px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:end}.visual-label strong{font:800 28px 'Barlow Condensed';letter-spacing:2px}.visual-label small{color:#ff9aaa;letter-spacing:2px;font-size:9px}.float-chip{position:absolute;z-index:4;top:26px;right:24px;background:#0b0b10c9;border:1px solid #ffffff22;border-radius:8px;padding:10px 13px;font-size:10px;color:#ddd}.float-chip b{color:#ff6a85}
+.trust{border-block:1px solid var(--line);background:#0e0e14}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:19px 0;gap:20px}.trust-item{display:flex;align-items:center;justify-content:center;gap:11px;color:#d6d6df;font-size:12px;font-weight:700}.trust-item i{font-style:normal;font-size:20px}
+.section{padding:75px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-head h2{font:800 43px 'Barlow Condensed';text-transform:uppercase;margin:0}.section-head p{margin:6px 0 0;color:var(--muted);font-size:13px}.section-tag{font-size:10px;letter-spacing:1.5px;color:#ff7d94;font-weight:800}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{background:linear-gradient(145deg,#191923,#111119);border:1px solid #ffffff13;border-radius:13px;padding:21px;position:relative;transition:.22s}.product:hover{transform:translateY(-4px);border-color:#ed365b80;box-shadow:0 15px 35px #0005}.product.popular{border-color:#ed365b80}.ribbon{position:absolute;right:14px;top:14px;background:#e92b50;color:white;padding:5px 8px;border-radius:4px;font-size:9px;font-weight:900;letter-spacing:.5px}.gem{height:78px;display:flex;align-items:center;justify-content:center;font-size:42px;background:radial-gradient(circle,#9d1c3b55,transparent 68%);margin-bottom:10px}.product h3{margin:0;font-size:18px}.product .sub{color:var(--muted);font-size:11px;margin:6px 0 17px}.price-row{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ffffff12;padding-top:14px;margin-top:5px}.price{font-weight:800;font-size:13px}.price small{display:block;color:#8f8f9e;font-size:9px;font-weight:500;margin-top:3px}.product .btn{width:100%;margin-top:16px;padding:12px}
+.how{background:linear-gradient(180deg,#101017,#0b0b10);border-block:1px solid #ffffff0e}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:23px;border:1px solid #ffffff13;border-radius:12px;background:#15151d}.step-num{font:800 35px 'Barlow Condensed';color:var(--red)}.step h3{font-size:15px;margin:10px 0 8px}.step p{color:var(--muted);font-size:12px;line-height:1.7;margin:0}
+.order-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px}.contact-card,.form-card{border:1px solid #ffffff16;background:linear-gradient(145deg,#181821,#111119);border-radius:14px;padding:26px}.contact-card h3,.form-card h3{font:800 28px 'Barlow Condensed';text-transform:uppercase;margin:0 0 12px}.contact-card p{font-size:13px;color:var(--muted);line-height:1.8}.whatsapp-number{font-size:20px;font-weight:800;margin:18px 0}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}.field.full{grid-column:1/-1}.field label{font-size:11px;font-weight:800;color:#dedee7}.field input,.field select,.field textarea{background:#0b0b11;border:1px solid #343440;border-radius:7px;padding:13px;color:white;outline:none;font-size:12px;width:100%}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--red)}.field select option{background:#111}.form-note{font-size:10px;line-height:1.6;color:#9292a0;margin:12px 0 0}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}.faq details{background:#14141c;border:1px solid #ffffff12;border-radius:9px;padding:16px}.faq summary{font-weight:700;font-size:12px;cursor:pointer}.faq p{font-size:11px;color:var(--muted);line-height:1.7;margin-bottom:0}
+footer{border-top:1px solid var(--line);padding:35px 0;background:#08080c}.footer{display:flex;justify-content:space-between;gap:25px;align-items:start}.footer p{font-size:11px;color:#858592;line-height:1.7}.footer-links{display:flex;gap:18px;color:#b5b5c0;font-size:11px}.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;background:#20c875;color:#06130b;padding:13px 17px;border-radius:40px;font-size:12px;font-weight:900;box-shadow:0 8px 30px #0009}
+@media(max-width:800px){.navlinks,.status{display:none}.hero{grid-template-columns:1fr;padding:53px 0 43px;gap:30px}.hero-visual{height:300px}.crystal{font-size:120px}.products{grid-template-columns:repeat(2,1fr)}.order-layout{grid-template-columns:1fr}.section{padding:55px 0}}
+@media(max-width:540px){.nav{height:65px}.logo{font-size:26px}.navright .btn{padding:11px 12px;font-size:10px}.hero{min-height:0}.hero h1{font-size:61px}.hero-visual{height:255px}.products,.steps,.trust-grid,.faq{grid-template-columns:1fr}.trust-grid{gap:13px}.trust-item{justify-content:flex-start}.section-head{display:block}.section-head h2{font-size:37px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.footer{display:block}.footer-links{margin-top:20px}}
+</style>
+</head>
+<body>
+<div class="topbar">BEILUZA STORE · ATENCIÓN PERSONALIZADA POR WHATSAPP · PERÚ 🇵🇪</div>
+<header><div class="container nav">
+<a class="logo" href="#">BEILUZA<b>.</b></a>
+<nav class="navlinks"><a href="#recargas">Diamantes</a><a href="#como-comprar">Cómo comprar</a><a href="#pedido">Hacer pedido</a><a href="#preguntas">Preguntas</a></nav>
+<div class="navright"><span class="status"><i class="dot"></i> Atención por WhatsApp</span><a class="btn" href="#recargas">VER PAQUETES ↗</a></div>
+</div></header>
+<main>
+<section class="container hero">
+<div><div class="kicker">Tu próxima partida empieza aquí</div><h1>SUBE DE<br>NIVEL CON<br><span>DIAMANTES.</span></h1>
+<p class="hero-copy">Elige tu paquete de Free Fire y solicita tu recarga en unos pasos. En Beiluza te atendemos directamente por WhatsApp para confirmar precio, disponibilidad y detalles de tu pedido.</p>
+<div class="hero-actions"><a class="btn" href="#recargas">EXPLORAR PAQUETES&nbsp; →</a><a class="btn btn-outline" href="#como-comprar">CÓMO FUNCIONA</a></div>
+<div class="micro"><span>✓ Pedido directo por WhatsApp</span><span>✓ Atención personalizada</span><span>✓ Sin pedir tu contraseña</span></div></div>
+<div class="hero-visual"><div class="float-chip">RECARGAS <b>FREE FIRE</b></div><div class="crystal">💎</div><div class="visual-label"><div><small>PREPARA TU PRÓXIMA PARTIDA</small><br><strong>BEILUZA STORE</strong></div><small>FF / PERÚ</small></div></div>
+</section>
+<div class="trust"><div class="container trust-grid"><div class="trust-item"><i>💬</i> Atención directa por WhatsApp</div><div class="trust-item"><i>🛡️</i> Nunca compartas tu contraseña</div><div class="trust-item"><i>⚡</i> Pedido fácil y personalizado</div></div></div>
+<section class="section container" id="recargas"><div class="section-head"><div><div class="section-tag">ELIGE TU RECARGA</div><h2>PAQUETES DE DIAMANTES</h2><p>Selecciona tu paquete y consulta el precio actualizado por WhatsApp.</p></div></div><div class="products" id="products"></div></section>
+<section class="section how" id="como-comprar"><div class="container"><div class="section-head"><div><div class="section-tag">RÁPIDO Y SENCILLO</div><h2>¿CÓMO COMPRAR?</h2><p>Completa estos tres pasos para solicitar tu recarga.</p></div></div><div class="steps">
+<div class="step"><div class="step-num">01</div><h3>Escoge tus diamantes</h3><p>Revisa los paquetes disponibles y selecciona la cantidad que deseas.</p></div>
+<div class="step"><div class="step-num">02</div><h3>Completa tus datos</h3><p>Ingresa tu UID y nickname para que podamos identificar correctamente tu pedido.</p></div>
+<div class="step"><div class="step-num">03</div><h3>Confirma por WhatsApp</h3><p>Se abrirá un mensaje con tu pedido. Nuestro equipo confirmará el precio y los pasos para continuar.</p></div>
+</div></div></section>
+<section class="section container" id="pedido"><div class="section-head"><div><div class="section-tag">ESTAMOS PARA AYUDARTE</div><h2>HAZ TU PEDIDO</h2><p>Déjanos los datos del juego y te atenderemos por WhatsApp.</p></div></div><div class="order-layout">
+<div class="contact-card"><div class="section-tag">BEILUZA SUPPORT</div><h3>¿LISTO PARA RECARGAR?</h3><p>Si tienes dudas sobre los paquetes o necesitas ayuda con tu pedido, escríbenos. Te responderemos directamente por WhatsApp.</p><div class="whatsapp-number">+51 962 798 004</div><a class="btn btn-green" href="https://wa.me/51962798004" target="_blank" rel="noopener">ABRIR WHATSAPP ↗</a><p style="font-size:10px;margin-top:22px">Horario de atención y disponibilidad: consultar por WhatsApp.</p></div>
+<form class="form-card" id="orderForm"><h3>DATOS DE TU RECARGA</h3><div class="form-grid">
+<div class="field full">
+<label for="uid">ID DE JUGADOR (UID) *</label>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<input id="uid" required inputmode="numeric" pattern="[0-9]{5,20}" placeholder="Escribe tu ID de jugador" style="flex:1;min-width:180px">
+<button class="btn btn-outline" type="button" id="lookupBtn">CONSULTAR ID</button>
+</div>
+<div id="lookupStatus" class="form-note" aria-live="polite">Consulta tu UID para intentar completar tu nickname automáticamente.</div>
+</div>
+<div class="field"><label for="nick">NICKNAME *</label><input id="nick" required maxlength="30" placeholder="Nombre en Free Fire"></div>
+<div class="field"><label for="pack">PAQUETE *</label><select id="pack" required><option value="">Selecciona diamantes</option></select></div>
+<div class="field full"><label for="comment">COMENTARIO (OPCIONAL)</label><input id="comment" maxlength="180" placeholder="Escribe aquí alguna consulta"></div>
+</div><button class="btn" style="width:100%" type="submit">ENVIAR PEDIDO POR WHATSAPP&nbsp; ↗</button><p class="form-note">Al pulsar el botón se abrirá WhatsApp con tu pedido preparado. Verifica los datos antes de enviarlo. Nunca solicitamos contraseñas, códigos de verificación ni acceso a tu cuenta.</p></form>
+</div></section>
+<section class="section container" id="preguntas"><div class="section-head"><div><div class="section-tag">ANTES DE PEDIR</div><h2>PREGUNTAS FRECUENTES</h2></div></div><div class="faq">
+<details><summary>¿Cómo sé cuánto cuesta cada paquete?</summary><p>Los precios se confirman por WhatsApp antes de continuar con el pedido.</p></details>
+<details><summary>¿Qué datos necesito para solicitar una recarga?</summary><p>Tu UID, nickname y el paquete de diamantes que deseas. No compartas tu contraseña.</p></details>
+<details><summary>¿El pedido se realiza automáticamente?</summary><p>No. El formulario prepara un mensaje de WhatsApp para que puedas conversar y confirmar los detalles con Beiluza.</p></details>
+<details><summary>¿Beiluza está afiliada a Garena?</summary><p>Beiluza es una tienda independiente y no está afiliada ni respaldada por Garena.</p></details>
+</div></section>
+</main>
+<footer><div class="container footer"><div><a class="logo" href="#">BEILUZA<b>.</b></a><p>Tu tienda gamer de recargas con atención personalizada.<br>WhatsApp: +51 962 798 004</p></div><div class="footer-links"><a href="#recargas">Paquetes</a><a href="#pedido">Contacto</a><a href="#preguntas">Preguntas</a></div></div><div class="container"><p style="font-size:9px;color:#777783;margin-top:25px">© <span id="year"></span> Beiluza Store. Todos los derechos reservados. Free Fire es una marca de sus respectivos propietarios. Beiluza es una tienda independiente.</p></div></footer>
+<a class="wa-float" href="https://wa.me/51962798004" target="_blank" rel="noopener">☏ WHATSAPP</a>
+<script>
+const packs=[
+{name:"100 diamantes",qty:100,detail:"Para una recarga pequeña"},
+{name:"310 diamantes",qty:310,detail:"Una opción para tu próxima partida"},
+{name:"520 diamantes",qty:520,detail:"Uno de los paquetes más elegidos",popular:true},
+{name:"1,060 diamantes",qty:1060,detail:"Para quienes quieren más"},
+{name:"2,180 diamantes",qty:2180,detail:"Paquete para jugadores frecuentes"},
+{name:"5,600 diamantes",qty:5600,detail:"Paquete de gran cantidad"}
+];
+const grid=document.getElementById("products"),select=document.getElementById("pack");
+packs.forEach(p=>{
+ const opt=document.createElement("option");opt.value=p.name;opt.textContent=p.name;select.appendChild(opt);
+ const card=document.createElement("article");card.className="product"+(p.popular?" popular":"");
+ card.innerHTML=`${p.popular?'<span class="ribbon">MÁS ELEGIDO</span>':""}<div class="gem">💎</div><h3>${p.name}</h3><div class="sub">${p.detail}</div><div class="price-row"><div class="price">Consultar precio<small>Confirmación por WhatsApp</small></div><span style="font-size:10px;color:#ff8298;font-weight:800">FF</span></div><button class="btn" type="button" data-package="${p.name}">SELECCIONAR →</button>`;
+ grid.appendChild(card);
+});
+document.querySelectorAll("[data-package]").forEach(btn=>btn.addEventListener("click",()=>{select.value=btn.dataset.package;document.getElementById("pedido").scrollIntoView({behavior:"smooth"});}));
+const lookupBtn=document.getElementById("lookupBtn");
+const lookupStatus=document.getElementById("lookupStatus");
+lookupBtn.addEventListener("click", async ()=>{
+ const uid=document.getElementById("uid").value.trim();
+ const nickInput=document.getElementById("nick");
+ if(!/^[0-9]{5,20}$/.test(uid)){
+   lookupStatus.textContent="Ingresa un UID numérico válido (5 a 20 dígitos).";
+   lookupStatus.style.color="#ff8298";
+   return;
+ }
+ lookupBtn.disabled=true; lookupBtn.textContent="CONSULTANDO...";
+ lookupStatus.textContent="Buscando el perfil del jugador. Esto puede tardar unos segundos...";
+ lookupStatus.style.color="#b5b5c1";
+ try{
+   const response=await fetch(`/.netlify/functions/player?uid=${encodeURIComponent(uid)}`);
+   const data=await response.json();
+   if(!response.ok || !data.nickname) throw new Error(data.error || "No se encontró el jugador.");
+   nickInput.value=data.nickname;
+   lookupStatus.textContent=`✓ Jugador encontrado: ${data.nickname}${data.region ? " · Región: "+data.region : ""}. Verifica que sea tu cuenta.`;
+   lookupStatus.style.color="#65dfa0";
+ }catch(err){
+   lookupStatus.textContent=err.message || "No se pudo consultar el UID. Inténtalo nuevamente o escribe tu nickname manualmente.";
+   lookupStatus.style.color="#ff8298";
+ }finally{
+   lookupBtn.disabled=false; lookupBtn.textContent="CONSULTAR ID";
+ }
+});
+document.getElementById("uid").addEventListener("input",()=>{
+ lookupStatus.textContent="Pulsa «Consultar ID» para buscar el nickname.";
+ lookupStatus.style.color="#9292a0";
+});
+document.getElementById("orderForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const uid=document.getElementById("uid").value.trim(),nick=document.getElementById("nick").value.trim(),pack=select.value,comment=document.getElementById("comment").value.trim();
+ const message=`Hola, Beiluza Store. Quiero solicitar una recarga de Free Fire.\n\nPaquete: ${pack}\nUID: ${uid}\nNickname: ${nick}${comment?`\nComentario: ${comment}`:""}\n\nPor favor, confírmame el precio y cómo continuar con mi pedido.`;
+ window.open("https://wa.me/51962798004?text="+encodeURIComponent(message),"_blank","noopener");
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>

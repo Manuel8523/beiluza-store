@@ -1,0 +1,21 @@
+BEILUZA STORE — paquete listo para Netlify
+
+Estructura:
+- public/index.html: página visible.
+- netlify/functions/player.js: consulta de UID en servidor.
+- netlify.toml: configuración de publicación.
+
+Despliegue recomendado:
+1. Sube TODO el contenido de esta carpeta a la raíz de un repositorio GitHub.
+2. En Netlify: Add new project > Import an existing project > GitHub.
+3. Selecciona el repositorio.
+4. Build command: dejar vacío.
+5. Publish directory: public.
+6. Functions directory: netlify/functions (si aparece el campo).
+7. Deploy.
+
+La función consulta un servicio comunitario no oficial. Puede fallar, limitar consultas o cambiar su API. El formulario permite escribir el nickname manualmente si no se encuentra.
+
+Prueba:
+https://TU-SITIO.netlify.app/.netlify/functions/player?uid=TU_UID
+Debe responder un JSON con nickname si el proveedor devuelve datos.
