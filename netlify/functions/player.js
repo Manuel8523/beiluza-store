@@ -1,55 +1,124 @@
-exports.handler = async (event) => {
-  const headers = {
-    "Content-Type": "application/json; charset=utf-8",
-    "Cache-Control": "no-store",
-    "Access-Control-Allow-Origin": "*"
+
+const API_BASE = "https://siambhau69.eu.cc";
+const REGION = "SAC";
+
+const headers = {
+  "Content-Type": "application/json; charset=utf-8",
+  "Cache-Control": "no-store",
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, OPTIONS"
+};
+
+function response(statusCode, data) {
+  return {
+    statusCode,
+    headers,
+    body: JSON.stringify(data)
   };
+}
+
+exports.handler = async (event) => {
+  if (event.httpMethod === "OPTIONS") {
+    return {
+      statusCode: 204,
+      headers,
+      body: ""
+    };
+  }
 
   if (event.httpMethod !== "GET") {
-    return { statusCode: 405, headers, body: JSON.stringify({ error: "Método no permitido." }) };
+    return response(405, {
+      error: "Método no permitido."
+    });
   }
 
-  const uid = (event.queryStringParameters && event.queryStringParameters.uid || "").trim();
+  const uid = String(
+    event.queryStringParameters?.uid || ""
+  ).trim();
+
   if (!/^[0-9]{5,20}$/.test(uid)) {
-    return { statusCode: 400, headers, body: JSON.stringify({ error: "UID inválido. Ingresa entre 5 y 20 dígitos." }) };
+    return response(400, {
+      error: "Ingresa un UID válido."
+    });
   }
 
-  const endpoints = [
-    `https://api2.nftoken.info/checkbanned?id=${encodeURIComponent(uid)}`,
-    `https://api2.nftoken.info/player-info?uid=${encodeURIComponent(uid)}`
-  ];
+  const apiKey = process.env.SIAMBHAU_API_KEY;
 
-  for (const url of endpoints) {
-    try {
-      const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 9000);
-      const upstream = await fetch(url, {
-        method: "GET",
-        headers: { "Accept": "application/json", "User-Agent": "BeiluzaStore/1.0" },
-        signal: controller.signal
+  if (!apiKey) {
+    return response(500, {
+      error: "No se encontró la clave API en Netlify."
+    });
+  }
+
+  const url = new URL(
+    "/freefireinfo/bhau",
+    API_BASE
+  );
+
+  url.searchParams.set("uid", uid);
+  url.searchParams.set("region", REGION);
+  url.searchParams.set("key", apiKey);
+
+  const controller = new AbortController();
+
+  const timeout = setTimeout(
+    () => controller.abort(),
+    15000
+  );
+
+  try {
+    const upstream = await fetch(url.toString(), {
+      method: "GET",
+      headers: {
+        "Accept": "application/json"
+      },
+      signal: controller.signal
+    });
+
+    const data = await upstream.json().catch(() => null);
+
+    if (!upstream.ok) {
+      console.error("SiamBhau HTTP status:", upstream.status);
+
+      return response(502, {
+        error: "El proveedor rechazó la consulta.",
+        providerStatus: upstream.status
       });
-      clearTimeout(timeout);
-      if (!upstream.ok) continue;
-      const data = await upstream.json();
-      const nickname = data.nickname || data.AccountInfo?.AccountName || data.basicInfo?.nickname || data.accountInfo?.nickname;
-      if (typeof nickname === "string" && nickname.trim()) {
-        const region = data.region || data.AccountInfo?.AccountRegion || data.basicInfo?.region || "";
-        return {
-          statusCode: 200,
-          headers,
-          body: JSON.stringify({ uid, nickname: nickname.trim(), region })
-        };
-      }
-    } catch (_) {
-      // Try the next endpoint; never return upstream internals to the browser.
     }
-  }
 
-  return {
-    statusCode: 404,
-    headers,
-    body: JSON.stringify({
-      error: "No se pudo encontrar el nickname. El servicio gratuito puede estar temporalmente fuera de línea o no reconocer esta región. Puedes escribir tu nickname manualmente."
-    })
-  };
+    const nickname = data?.basicInfo?.nickname;
+
+    if (
+      typeof nickname !== "string" ||
+      !nickname.trim()
+    ) {
+      console.error(
+        "Respuesta sin nickname:",
+        data?.code || "UNKNOWN"
+      );
+
+      return response(404, {
+        error: data?.error ||
+          "No se encontró el jugador en la región SAC."
+      });
+    }
+
+    return response(200, {
+      uid: String(data.basicInfo.accountId || uid),
+      nickname: nickname.trim(),
+      region: data.basicInfo.region || REGION
+    });
+
+  } catch (error) {
+    console.error("SiamBhau error:", error.message);
+
+    return response(502, {
+      error: error.name === "AbortError"
+        ? "La consulta tardó demasiado."
+        : "No se pudo conectar con el proveedor."
+    });
+
+  } finally {
+    clearTimeout(timeout);
+  }
 };
