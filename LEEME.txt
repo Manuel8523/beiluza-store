@@ -1,0 +1,32 @@
+BEILUZA STORE — ARCHIVOS CORREGIDOS PARA CLOUDFLARE
+
+Este proyecto corrige la consulta de nickname y la configuración de Cloudflare Workers.
+
+ESTRUCTURA IMPORTANTE:
+- wrangler.jsonc: va en la raíz del repositorio.
+- src/worker.js: contiene la función de consulta de UID.
+- public/index.html: página de la tienda.
+- public/assets/: imágenes y banner.
+
+PUBLICAR:
+1. Descomprime el ZIP.
+2. Reemplaza los archivos del repositorio GitHub por los de esta carpeta, respetando las carpetas.
+3. No muevas wrangler.jsonc dentro de public.
+4. En Cloudflare, el Root directory debe ser /.
+5. Build command: vacío.
+6. Deploy command: npx wrangler deploy.
+7. Si Cloudflare no despliega automáticamente tras el commit, entra en Deployments y pulsa New deployment.
+
+PRUEBA DEL NICKNAME:
+https://TU-DOMINIO/api/player?uid=1919368681
+
+La función consulta:
+- https://api2.nftoken.info/checkbanned?id=UID
+- https://api2.nftoken.info/player-info?uid=UID
+- https://api2.nftoken.info/get?uid=UID&region=SAC
+
+No pongas claves API en index.html ni compartas claves privadas. La consulta usa un servicio externo y puede fallar temporalmente; en ese caso el cliente podrá escribir su nickname y confirmarlo por WhatsApp.
+
+CONTACTO:
+WhatsApp +51 962 798 004
+TikTok @beiluza
