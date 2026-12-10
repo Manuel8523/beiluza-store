@@ -1,0 +1,20 @@
+BEILUZA STORE — PRIMER DOCUMENTO NETLIFY
+
+Este ZIP contiene el sitio web y la función de consulta de UID.
+
+PARA PUBLICAR EN NETLIFY:
+1. Descomprime el ZIP.
+2. Sube el contenido de la carpeta BeiluZa_Store_Netlify a tu repositorio conectado con Netlify.
+3. En Netlify, conserva SIAMBHAU_API_KEY como variable secreta.
+4. Comprueba que la variable esté disponible para Functions y Runtime y que tenga valor en Production.
+5. Build command: vacío.
+6. Publish directory: public.
+7. La carpeta de funciones ya está configurada como netlify/functions.
+8. Haz un nuevo deploy después de guardar la variable.
+
+PRUEBA UID:
+https://TU-SITIO.netlify.app/.netlify/functions/player?uid=1919368681
+
+No compartas tu SubApiKey. No la pegues en archivos públicos ni en el chat.
+
+La página envía los pedidos a WhatsApp +51 962 798 004 y muestra TikTok @beiluza.
