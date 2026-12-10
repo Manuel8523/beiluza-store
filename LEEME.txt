@@ -1,9 +1,0 @@
-BEILUZA STORE — ACTUALIZACIÓN PROFESIONAL
-
-1. Descomprime este ZIP.
-2. Sube el contenido de la carpeta a la raíz del repositorio GitHub beiluza-store, reemplazando los archivos correspondientes.
-3. No borres la variable SIAMBHAU_API_KEY de Netlify.
-4. Verifica que netlify.toml siga en la raíz y que la carpeta netlify/functions esté al mismo nivel que public.
-5. Netlify publicará automáticamente el nuevo diseño cuando se actualice la rama main.
-
-La página conserva la consulta de UID, el formulario de WhatsApp, los precios y las condiciones de promociones.
